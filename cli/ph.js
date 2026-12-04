@@ -7,11 +7,6 @@
 //
 // Command line interface to Philips Hue API.
 
-import { createRequire } from 'node:module'
-
 import { PhTool } from 'hb-hue-tools/PhTool'
 
-const require = createRequire(import.meta.url)
-const packageJson = require('../package.json')
-
-new PhTool(packageJson).main()
+new PhTool().main()
